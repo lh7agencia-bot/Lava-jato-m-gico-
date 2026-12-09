@@ -1,5 +1,5 @@
 import { ArrowDown, MapPin, MessageCircle, ShieldCheck, Truck, Users, Car } from 'lucide-react';
-import { BUSINESS_INFO, buildWhatsAppUrl } from '../data/services';
+import { BUSINESS_INFO } from '../data/services';
 import { ResilientImage } from './ResilientImage';
 
 const PILLARS = [
@@ -26,56 +26,48 @@ const PILLARS = [
 ];
 
 export function HeroSection() {
-  const heroWhatsAppUrl = buildWhatsAppUrl(
-    'Olá! Vi o site do Jato Mágico Lava Car e gostaria de agendar um atendimento.'
-  );
-
   return (
     <section id="topo" className="border-b border-white/10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-12 lg:pt-14 lg:pb-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-10 lg:pt-12 lg:pb-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
           <div className="lg:col-span-7 flex flex-col justify-between py-2">
             <div>
-              <p className="text-xs sm:text-sm font-medium text-[#E5C158] tracking-wide mb-4">
+              <p className="text-xs sm:text-sm font-medium text-[#E5C158] tracking-wide mb-3">
                 Setor Oeste · Paraíso do Tocantins - TO · Lava Jato &amp; Estética Automotiva
               </p>
 
               <h1
                 className="font-bold tracking-tight text-[#F5F5F7] leading-[1.08] max-w-2xl"
-                style={{ fontSize: 'clamp(2.25rem, 4vw, 3.75rem)', textWrap: 'balance' }}
+                style={{ fontSize: 'clamp(2.25rem, 4vw, 3.5rem)', textWrap: 'balance' }}
               >
                 Cuidado total com seu carro em cada detalhe.
               </h1>
 
-              <p className="mt-5 text-base sm:text-lg text-[#A1A1AA] leading-relaxed max-w-2xl">
+              <p className="mt-4 text-base sm:text-lg text-[#A1A1AA] leading-relaxed max-w-2xl">
                 Da limpeza simples com cera a partir de{' '}
                 <span className="text-[#F5F5F7] font-semibold font-mono tabular-nums">
                   R$ 70,00
                 </span>{' '}
-                ao detalhamento técnico completo, higienização a seco, polimento e vitrificação de
-                pintura. Atendimento ágil na{' '}
-                <span className="text-[#E4E4E7]">R. Bernardino Maciel, 2136</span> ou com busca e
-                entrega na cidade.
+                ao detalhamento completo, lavagem de chassi, motor e polimento. Monte sua limpeza
+                abaixo e envie o pedido direto no WhatsApp.
               </p>
             </div>
 
-            <div className="mt-8 space-y-6">
+            <div className="mt-7 space-y-5">
               <div className="flex flex-wrap items-center gap-3">
                 <a
-                  href={heroWhatsAppUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#orcamento"
                   className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-sm font-semibold text-[#0A0A0B] bg-[#D4AF37] hover:bg-[#E5C158] rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4AF37]"
                 >
                   <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
-                  <span>Agendar pelo WhatsApp</span>
+                  <span>Montar Minha Limpeza</span>
                 </a>
 
                 <a
                   href="#servicos"
                   className="inline-flex items-center justify-center gap-2 px-5 py-3.5 text-sm font-medium text-[#F5F5F7] bg-[#141418] hover:bg-[#1C1C22] border border-white/15 rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4AF37]"
                 >
-                  <span>Ver 14 Serviços e Preços</span>
+                  <span>Ver Lista de Serviços</span>
                   <ArrowDown className="w-4 h-4 text-[#D4AF37] shrink-0" aria-hidden="true" />
                 </a>
               </div>

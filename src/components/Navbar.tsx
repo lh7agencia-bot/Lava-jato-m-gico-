@@ -3,10 +3,10 @@ import { Menu, MessageCircle, X } from 'lucide-react';
 import { BUSINESS_INFO, buildWhatsAppUrl } from '../data/services';
 
 const NAV_LINKS = [
+  { href: '#orcamento', label: 'Orçamento' },
   { href: '#servicos', label: 'Serviços' },
   { href: '#tabela-porte', label: 'Valores' },
-  { href: '#resultados', label: 'Resultados' },
-  { href: '#orcamento', label: 'Orçamento' },
+  { href: '#resultados', label: 'Espaço & Fotos' },
   { href: '#localizacao', label: 'Localização' },
 ];
 
