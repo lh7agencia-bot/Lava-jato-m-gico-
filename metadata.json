@@ -1,0 +1,6 @@
+{
+  "name": "Jato Mágico | Lava Car",
+  "description": "Lava-jato e estética automotiva em Paraíso do Tocantins - TO. Limpeza simples, premium, detalhada, polimento técnico, higienização e vitrificação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
